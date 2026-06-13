@@ -1,0 +1,7 @@
+Model,Variant,Mean_F1,Std_F1,Mean_Pre,Mean_Rec,Retrains,Init_ms
+Isolation Forest,Static,0.1011,0.1861,0.0662,0.5306,—,381.3
+Isolation Forest,Adaptive,0.1451,0.2517,0.1299,0.3346,9,381.3
+One-Class SVM,Static,0.095,0.1795,0.0611,0.3701,—,343.9
+One-Class SVM,Adaptive,0.1639,0.2782,0.1332,0.2886,9,343.9
+LSTM Autoencoder,Static,0.0937,0.1776,0.0601,0.5648,—,92483.2
+LSTM Autoencoder,Adaptive,0.0665,0.1617,0.0589,0.3842,9,92483.2
